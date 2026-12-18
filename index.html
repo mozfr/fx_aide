@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ma configuration – Assistance Firefox mozfr</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ma configuration Firefox</h1>
+    <p>Pour aider les bénévoles à répondre à votre question, joignez-y les informations ci-dessous.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Informations détectées</h2>
+      <p class="note">Tout est calculé dans votre navigateur&nbsp;: rien n’est envoyé à un serveur.</p>
+      <table id="infos" aria-live="polite"></table>
+      <div id="warnings"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Copier dans votre message</h2>
+      <div class="tabs" role="tablist">
+        <button role="tab" id="tab-bbcode" aria-selected="true">Forum (BBCode)</button>
+        <button role="tab" id="tab-text" aria-selected="false">Texte brut</button>
+      </div>
+      <textarea id="output" readonly rows="12" aria-label="Configuration à copier"></textarea>
+      <p>
+        <button id="copy" class="primary">Copier</button>
+        <span id="copied" role="status"></span>
+      </p>
+      <p class="note">Collez ensuite ce texte dans votre message sur les forums d’assistance.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Pour aller plus loin (facultatif)</h2>
+      <p>Un site web ne peut pas lire vos extensions, votre profil ni vos préférences modifiées. Si l’on vous le demande&nbsp;:</p>
+      <ol>
+        <li>Tapez <code>about:support</code> dans la barre d’adresse de Firefox.</li>
+        <li>Cliquez sur «&nbsp;Copier le texte dans le presse-papiers&nbsp;».</li>
+        <li>Collez-le dans votre message (entre balises <code>[code]</code> ou dans un fichier joint).</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mini-site d’aide de <a href="https://forums.mozfr.org/">forums.mozfr.org</a>.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
